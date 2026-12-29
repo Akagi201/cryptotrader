@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	API = "https://api.fixer.io/latest"
+	API = "https://allratestoday.com/api/compat/exchangeratesapi/latest"
 )
 
 // Fixer API data
